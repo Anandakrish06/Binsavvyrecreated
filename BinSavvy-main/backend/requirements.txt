@@ -1,0 +1,24 @@
+Django==5.0.2
+djangorestframework==3.14.0
+djangorestframework-simplejwt==5.3.1
+django-cors-headers==4.3.1
+python-dotenv==1.0.1
+psycopg2-binary==2.9.9
+Pillow==10.2.0
+boto3==1.34.34
+django-storages==1.14.2
+celery==5.3.6
+redis==5.0.1
+# ultralytics pulls in torch/torchvision and large CUDA deps; avoid on Render
+# Keep YOLO optional via Roboflow-only path in production
+# Remove heavy CV deps for Render free tier
+# If you need local YOLO later, add these back
+# opencv-python-headless==4.9.0.80
+# numpy==1.26.4
+requests==2.32.4
+cloudinary==1.37.0
+firebase-admin==6.4.0
+roboflow==1.2.0
+eventlet==0.35.2
+gunicorn==21.2.0
+whitenoise==6.6.0
